@@ -1,0 +1,227 @@
+body {
+  background-color: #6b5b41;
+}
+.container {
+  margin-left: 200px;
+  margin-right: 200px;
+  margin: 200px;
+}
+.first {
+  height: 600px;
+  width: 100%;
+  margin-bottom:40px;
+  display: flex;
+}
+.second {
+  height:600px;
+  width: 100%;
+  display: flex;
+}
+.first-male {
+  height: 600px;
+  width: 40%;
+}
+.first-female {
+  height: 600px;
+  width: 60%;
+  margin-left: 15px;
+}
+.second-male {
+  height:600px;
+  width: 60%;
+  margin-right: 15px;
+  display: flex;
+}
+.second-female {
+  background-color: #1d3331;
+  height:600px;
+  width: 40%;
+}
+.one {
+  background-color: #1d3331;
+  height:150px;
+}
+.two {
+  height:600px;
+  width: 100%;
+  display: flex;
+}
+.ref{
+  padding:10px;
+  color:#6b5b41;
+  font:20px;
+}
+.fm-two {
+  background-color: #545454;
+  height: 400px;
+  width: 70%;
+}
+.rpic{
+  width:100%;
+  height:400px;
+  object-fit: cover;
+}
+.fm-twos {
+  background-color: #1d3331;
+  height: 400px;
+  width: 30%;
+}
+.senior {
+  height:150px;
+  display: flex;
+}
+.firstfruit {
+  background-color: #1d3331;
+  height:150px;
+  width: 50%;
+}
+  .wexp{
+    font:10px;
+    color: #6b5b41;
+    
+  }
+
+.editt{
+  color: white;
+  margin-top:10px;
+  margin-inline-end:20px;
+  text-align: end;
+  font-size: 20px;
+}
+.edit{
+  color:white;
+  padding:3px;
+  margin:10px;
+}
+.Od {
+  height:300px;
+  display: flex;
+}
+.first-twin {
+  height:300px;
+  background-color: #1d3331;
+  width: 40%;
+}
+.slim-twin {
+  height:300px;
+  background-color: #1d3331;
+  width: 40%;
+}
+.first-tw0 {
+  height:300px;
+  background-color: #545454;
+  width: 40%;
+}
+.rpic2{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+.Ak {
+  height:150px;
+  display: flex;
+}
+.secondtwin {
+  height: 150px;
+  background-color: #545454;
+  width: 50%;
+}
+.rpic3{
+  height:150px;
+  width:100%;
+  object-fit: cover;
+}
+.chubby {
+  height: 150px;
+  background-color: #1d3331;
+  width: 50%;
+}
+.family {
+  height:600px;
+  width: 40%;
+}
+.fam {
+  height:300px;
+  background-color: #1d3331;
+}
+.fami {
+  height:300px;
+  background-color: #545454;
+}
+.rpic4{
+  height:300px;
+  width:100%;
+  object-fit: cover;
+}
+.big {
+  height:600px;
+  background-color: #1d3331;
+  width: 60%;
+}
+.first-badge {
+  height:150px;
+}
+.boys {
+  height:150px;
+  display: flex;
+}
+.boy {
+  height:150px;
+  background-color: #545454;
+  width: 50%;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-top: 10px;
+}
+.rpic5{
+  height:150px;
+  width:100%;
+  object-fit: cover;
+}
+.girls {
+  height:150px;
+  display: flex;
+}
+.girl {
+  height:150px;
+  background-color: #1d3331;
+  width: 50%;
+}
+.house-one {
+  height:300px;
+  display: flex;
+}
+.compound {
+  height:300px;
+  background-color: #1d3331;
+  width: 50%;
+}
+.village {
+  height:300px;
+  width: 50%;
+}
+.villa {
+  height:150px;
+  background-color: #545454;
+  margin-right: 20px;
+}
+.rpic6{
+  height:150px;
+  width:100%;
+  object-fit: cover;
+}
+.vill {
+  height:150px;
+  background-color: #1d3331;
+}
+
+.society {
+  height: 250px;
+  background-color: #545454;
+  margin-right: 20px;
+}
+.rpic7{
+  height:250px;
+  width:100%;
+  object-fit: cover;
+}

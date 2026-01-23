@@ -1,0 +1,97 @@
+body {
+  background-color: #88542d;
+}
+table,
+th,
+td {
+  padding: 5px;
+  border-collapse: collapse;
+}
+.pen {
+  font-size: 5px;
+  height: 30px;
+  border-radius: 5px;
+}
+.one {
+  background-color: #e7437c;
+  color: white;
+  font-size: 20px;
+}
+.two {
+  background-color: #adc60c;
+  color: white;
+  font-size: 20px;
+}
+
+.three {
+  background-color: aqua;
+  color: white;
+  font-size: 20px;
+}
+
+.four {
+  background-color: #1bc9ba;
+  color: white;
+  font-size: 20px;
+}
+
+.five {
+  background-color: #febf55;
+  color: white;
+  font-size: 20px;
+}
+
+.six {
+  background-color: #d84315;
+  color: white;
+  font-size: 20px;
+}
+.capt{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 50px;
+  color: white;
+  text-align: center;
+}
+.seven {
+  background-color: #5a2f8c;
+  color: white;
+  font-size: 20px;
+}
+.house {
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top:50px;
+  margin-right:100px;
+}
+.queen {
+  display: flex;
+  justify-content: center;
+}
+
+.new {
+  height: 350px;
+  background-color: #d2d0d1;
+  width: 5%;
+  margin-right: 30px;
+}
+.major {
+  height: 370px;
+  width: 33.5%;
+}
+.box {
+  margin-top: 1px;
+  margin-left: 15px;
+  color: white;
+  font-size: 20px;
+}
+
+.pencil {
+  font-size: 3px;
+  height: 30px;
+  border-radius: 5px;
+  margin: 5px;
+  width: 80%;
+  margin-top:3px;
+}
